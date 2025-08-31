@@ -1,0 +1,67 @@
+# depslib dependency file v1.0
+1756593018 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\main.cpp
+	<iostream>
+	<teacher.h>
+	<School.h>
+
+1756267618 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\person.cpp
+	"person.h"
+
+1756267616 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\person.h
+	<iostream>
+
+1756591418 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\staff.cpp
+	"staff.h"
+
+1756267612 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\staff.h
+	<iostream>
+	<person.h>
+
+1756588197 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\student.cpp
+	"student.h"
+
+1756268070 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\student.h
+	<iostream>
+	<person.h>
+
+1756588801 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\teacher.cpp
+	"teacher.h"
+
+1756268847 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\teacher.h
+	<person.h>
+	<iostream>
+
+1756591455 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\course.cpp
+	"Course.h"
+	<iostream>
+
+1756578235 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\course.h
+	<iostream>
+
+1756579208 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\classroom.cpp
+	"Classroom.h"
+	<iostream>
+
+1756579652 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\classroom.h
+	<iostream>
+
+1756580384 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\exam.cpp
+	"Exam.h"
+	<iostream>
+
+1756580383 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\exam.h
+	<iostream>
+
+1756592860 c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\include\school.h
+	<iostream>
+	<Classroom.h>
+	<student.h>
+	<teacher.h>
+	<Course.h>
+	<staff.h>
+
+1756593449 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\exp22\src\school.cpp
+	"School.h"
+	<iostream>
+	<teacher.h>
+
